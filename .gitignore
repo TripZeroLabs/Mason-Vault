@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Local encrypted vault data
+data/
+*.key
+*.enc
+*.dat
+*.salt
+*.verifier
+
+# OS files
+.DS_Store
+*~

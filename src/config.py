@@ -1,0 +1,5 @@
+APP_NAME = "Mason Vault"
+APP_VERSION = "1.0.0"
+APP_BUILD = "v1.0.0 Official Release Candidate"
+COMPANY_NAME = "TripZero Labs"
+GITHUB_REPOSITORY = "TripZeroLabs/Mason-Vault"
